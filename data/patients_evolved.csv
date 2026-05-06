@@ -1,0 +1,12 @@
+patient_id,name,age,diagnosis,visit_date,billing_amount,hospital_id,insurance_type
+1,Alice,30.0,Diabetes,2024-01-01,200.0,H001,PPO
+2,Bob,45.0,Cardiac,2024-01-01,500.0,H002,HMO
+3,Charlie,,Diabetes,2024-01-02,300.0,H003,PPO
+3,Charlie,,Diabetes,2024-01-02,300.0,H001,HMO
+4,David,50.0,Cardiac,2024-01-03,,H002,PPO
+5,Eve,28.0,Flu,2024-01-03,150.0,H003,HMO
+6,Frank,,Flu,2024-01-04,180.0,H001,PPO
+7,Grace,35.0,Diabetes,2024-01-04,220.0,H002,HMO
+8,Henry,60.0,Cardiac,2024-01-05,700.0,H003,PPO
+9,Irene,42.0,Flu,2024-01-05,,H001,HMO
+10,Jack,55.0,Diabetes,2024-01-06,310.0,H002,PPO
