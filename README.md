@@ -1,7 +1,7 @@
-# Healthcare Medallion Pipeline — Lab 2
+# Healthcare Medallion Pipeline (PySpark)
 
 ## Overview
-A production-grade AI-powered ETL pipeline implementing the **Medallion Architecture** (Bronze → Silver → Gold) for a hospital data system.
+A production-grade PySpark ETL pipeline implementing the **Medallion Architecture** (Bronze → Silver → Gold) for a hospital data system.
 
 Built with **PySpark**, orchestrated via **Prefect**, tested with **pytest**, and ready for CI/CD via **GitHub Actions**.
 
@@ -40,7 +40,7 @@ data/patients.csv
 ## Project Structure
 
 ```
-Lab02/
+bookish-memory/
 ├── data/
 │   └── patients.csv
 ├── pipeline/
