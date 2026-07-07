@@ -40,7 +40,7 @@ data/patients.csv
 ## Project Structure
 
 ```
-bookish-memory/
+healthcare-medallion-pipeline/
 ├── data/
 │   └── patients.csv
 ├── pipeline/
